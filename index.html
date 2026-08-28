@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#ffd9e8" />
+    <title>雨婷今天吃什么？</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Noto+Sans+SC:wght@500;700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page-shell">
+      <div class="confetti confetti-one" aria-hidden="true">✦</div>
+      <div class="confetti confetti-two" aria-hidden="true">✿</div>
+      <div class="confetti confetti-three" aria-hidden="true">♥</div>
+      <div class="confetti confetti-four" aria-hidden="true">✦</div>
+
+      <section class="hero" aria-labelledby="page-title">
+        <div class="sticker sticker-left" aria-hidden="true">
+          <span>🍓</span>
+          <i>YUM!</i>
+        </div>
+
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> TODAY'S LITTLE QUESTION <span></span></p>
+          <h1 id="page-title">雨婷今天<br /><em>吃什么？</em></h1>
+          <p class="subtitle">别纠结啦，让今日份美食小精灵来替你决定。</p>
+          <button class="choose-button" id="choose-button" type="button">
+            <span class="button-sparkle" aria-hidden="true">✦</span>
+            雨婷这顿吃什么？
+            <span class="button-sparkle" aria-hidden="true">✦</span>
+          </button>
+          <p class="hint">点击开始抽选，今天的好运气会落在一道菜上。</p>
+        </div>
+
+        <div class="sticker sticker-right" aria-hidden="true">
+          <span>🍳</span>
+          <i>SO GOOD</i>
+        </div>
+      </section>
+
+      <section class="food-parade" aria-label="今日可抽选的美食">
+        <div class="food-track">
+          <span>🍜 螺蛳粉</span><span>🍗 炸鸡</span><span>🍛 猪脚饭</span>
+          <span>🍢 麻辣烫</span><span>🥘 黄焖鸡</span><span>🥟 水饺</span>
+          <span>🍜 螺蛳粉</span><span>🍗 炸鸡</span><span>🍛 猪脚饭</span>
+          <span>🍢 麻辣烫</span><span>🥘 黄焖鸡</span><span>🥟 水饺</span>
+        </div>
+      </section>
+
+      <section class="menu-note" aria-label="抽选说明">
+        <div class="note-icon" aria-hidden="true">🍥</div>
+        <p>大学生人气菜单已就位<br /><strong>饿的时候，选择困难症下线。</strong></p>
+        <div class="note-icon" aria-hidden="true">🥢</div>
+      </section>
+    </main>
+
+    <div class="result-modal" id="result-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-backdrop" data-close-modal></div>
+      <div class="modal-card">
+        <button class="close-button" type="button" aria-label="关闭抽选结果" data-close-modal>×</button>
+        <div class="modal-decor decor-one" aria-hidden="true">✿</div>
+        <div class="modal-decor decor-two" aria-hidden="true">✦</div>
+        <p class="modal-kicker" id="modal-title">今日幸运美食</p>
+        <div class="roulette-window" aria-live="polite">
+          <div class="roulette-list" id="roulette-list"></div>
+          <div class="roulette-marker" aria-hidden="true">⌄</div>
+        </div>
+        <p class="decision-label">雨婷，今天就去吃</p>
+        <p class="result-food" id="result-food">准备开转</p>
+        <p class="result-message" id="result-message">叮！幸福加载中……</p>
+        <button class="again-button" id="again-button" type="button" hidden>再抽一次</button>
+      </div>
+    </div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
